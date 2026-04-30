@@ -1,0 +1,5 @@
+
+
+variable "rg_map" {
+  
+}
